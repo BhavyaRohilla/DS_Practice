@@ -1,0 +1,21 @@
+1. Generator aur Iterator mein difference kya hai?
+2. yield aur return mein difference kya hai?
+3. Generator function call karne par execution immediately start kyun nahi hoti?
+4. Generator exhausted hone ke baad kya hota hai?
+5. Generator Expression aur List Comprehension mein difference kya hai?
+6. yield from ka use kya hai?
+7. Kya Generator ko multiple times iterate kar sakte hain?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
