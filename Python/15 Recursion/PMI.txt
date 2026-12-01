@@ -1,0 +1,60 @@
+1. What is PMI?
+PMI stands for Principle of Mathematical Induction
+
+it is a mathematical technique used to prove that statement is true for all natual number.
+
+For Example, we want to prove:
+    1+2+3+..+n=n(n+1)/2
+
+- How can we prove that this formula works for every natural number 
+We use PMI
+
+
+Two main steps of PMI
+STEP - 1
+Base Case
+check whether the given statement is true for the first natural number.
+Usually we start with n=1.
+STEP - 2
+Inductive step
+- Assume that the statement is true for n = k
+- Prove that it is also true for n=k+1
+
+
+
+************************************************************************
+Exmaple: sum of natural number
+Question Prove that 
+    1+2+3+...+n=n(n+1)/2
+
+Step 1:Base Case
+Put n=1
+LHS:  1
+RHS: 1(1+1)/2=1
+
+Therefore= LHS = RHS
+The base case is proved
+
+Step 2: Induction Hyposthesis
+Assume that the formula is true for n=k
+this means:
+    1+2+3+.....+k=k(k+1)/2
+
+This assumption is called the Induction Hyposthesis(IH)
+
+Step 3: Prove For n=k+1
+we need to prove:
+    1+2+3+.....+k+(k+1)(k+2)/2
+
+Start with the left-hand side
+    = 1+2+3+....+k+(k+1)
+
+using the Induction Hyposthesis:
+    k(k+1)/2+(k+1)
+
+Take the common denominator
+k(k+1)+2(k+1)/2
+
+Take the common factor
+=(k+1)(k+2)/2
+
